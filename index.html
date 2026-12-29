@@ -45,20 +45,15 @@
   "email": "information@policyaid.co.in",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "Shop No 6, Bhoomi Classic",
     "addressLocality": "Mumbai",
+    "postalCode": "400104",
     "addressRegion": "Maharashtra",
     "addressCountry": "IN"
   },
   "areaServed": "IN",
   "openingHours": "Mo-Sa 09:00-19:00",
-  "sameAs": ["https://wa.me/919930140305"],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "10000",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
+  "sameAs": ["https://wa.me/919930140305"]
 }
 </script>
 <script type="application/ld+json">
@@ -1358,6 +1353,19 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
 .exit-success{display:none}
 .exit-success i{font-size:2rem;color:#22c55e;margin-bottom:10px}
 .exit-success a{color:var(--teal-dark);font-weight:700}
+/* hero cards stacked so no card hides another's price */
+.cards-stack{display:flex;flex-direction:column;gap:14px;width:340px;height:auto}
+.cards-stack .ins-card{position:relative;top:auto;right:auto;bottom:auto;left:auto;width:100%;box-sizing:border-box;padding:14px 22px;animation:none}
+.cards-stack .c-emoji{font-size:1.2rem;margin:0 0 2px}
+.cards-stack .c-price{margin:2px 0}
+.cards-stack .c-badge{margin-top:4px}
+.cards-stack .c-emoji i{color:#fff !important}
+.home-more{max-width:1100px;margin:0 auto;text-align:center}
+.home-more>summary{cursor:pointer;font-weight:700;color:var(--teal-dark);padding:12px 24px;border:2px solid var(--teal);border-radius:50px;display:inline-block;list-style:none}
+.home-more>summary::-webkit-details-marker{display:none}
+.home-more[open]>summary{margin-bottom:1.5rem}
+.home-more[open]{text-align:left}
+.home-more[open]>summary{display:table;margin-left:auto;margin-right:auto}
 </style>
   <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"960f8c1951639b19f5f1d974cca6f630"})});</script>
 </head>
@@ -1414,8 +1422,8 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
   </ul>
 
   <div class="nav-btns">
-    <button class="btn-ghost" onclick="scrollToQuote()">Get Quote</button>
-    <button class="btn-nav" onclick="showSection('contact')">Talk to Us →</button>
+    <button class="btn-nav" onclick="scrollToQuote()">Get Quote</button>
+    <button class="btn-ghost" onclick="showSection('contact')">Talk to Us →</button>
   </div>
   <button class="hamburger" id="hamburger" onclick="toggleMobileNav()" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -1495,6 +1503,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
         <div class="c-price">₹299<span class="c-per">/trip</span></div>
         <div class="c-badge">50+ Countries</div>
       </div>
+      <p style="font-size:.72rem;color:var(--muted);text-align:center;margin:0">Example premiums only, not a quote.</p>
     </div>
   </div>
 </section>
@@ -1608,6 +1617,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
   <div class="s-label">Plan Comparison</div>
   <h2 class="s-title">7 Top Health Plans — Side by Side</h2>
   <p class="s-sub">We compare so you don't have to. Here's how 7 leading family floater plans stack up.</p>
+  <details class="home-more"><summary>Show the comparison table</summary>
   <div class="compare-scroll">
     <table class="compare-table">
       <thead>
@@ -1807,6 +1817,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
     <p style="font-size:.93rem;color:var(--mid);margin-bottom:1rem">Not sure which plan is right for your family? Our advisors compare all 22+ plans — free.</p>
     <button class="btn-primary" onclick="scrollToQuote()"><i class="fa-solid fa-shield-halved" style="color:var(--teal-dark)"></i> Get My Personalised Comparison</button>
   </div>
+</details>
 </section>
 
 <!-- HOW IT WORKS -->
@@ -1848,7 +1859,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
       <img src="/vikash.jpg" alt="Vikash Aggarwal, founder of Policy Aid" width="72" height="72" style="border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0">
       <div style="font-size:.82rem;line-height:1.6"><strong>Vikash Aggarwal</strong>, Founder · 22+ years in insurance · MBA, Aston University<br>POSP affiliated with Policy Bazar · IP 432083 (Karan Vijay Verma, partner)</div>
     </div>
-    <p style="font-size:.8rem;line-height:1.6;max-width:560px;margin:0 auto 20px;text-align:center"><strong>What happens next:</strong> we reply by phone or WhatsApp during sales hours (Mon–Sat, 9 AM – 7 PM IST). Keep your city, ages or vehicle number and any existing policy handy. The first consultation is free. <a href="/contact.html#how-we-earn">How we earn</a></p>
+    <p style="font-size:.8rem;line-height:1.6;max-width:560px;margin:0 auto 20px;text-align:center"><strong>What happens next:</strong> we reply by phone or WhatsApp during sales hours (Mon–Sat, 9 AM – 7 PM IST). Keep your city, ages or vehicle number and any existing policy handy. The first consultation is free.</p>
     <div class="q-form" id="quoteForm">
       <!-- Row 1: Name + Type (always visible) -->
       <input class="q-input" type="text" id="quoteName" placeholder="👤 Your Name" required>
@@ -2125,13 +2136,6 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
       <div class="faq-a">Coverage varies by insurer and plan. Several of our partner insurers now offer plans that include medical treatment for COVID-19 abroad and trip cancellation due to a COVID-positive diagnosis. Our advisors can help you select a plan with the right coverage based on your destination.</div>
     </div>
   </div>
-</section>
-
-<!-- CTA BANNER -->
-<section class="cta-banner">
-  <h2 class="s-title">Ready for Your<br>Insurance First Aid?</h2>
-  <p>Find the right insurance at the right price with Policy Aid.</p>
-  <a class="btn-white" onclick="scrollToQuote()">Get Free Quote Now →</a>
 </section>
 
 </div><!-- /page-home -->
@@ -2836,7 +2840,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
       <div class="c-item"><div class="c-icon"><i class="fa-solid fa-envelope"></i></div><div><div class="c-label">Email</div><div class="c-val"><a href="mailto:information@policyaid.co.in" style="color:var(--dark)">information@policyaid.co.in</a></div></div></div>
       <div class="c-item"><div class="c-icon"><i class="fa-solid fa-shield-halved" style="color:var(--teal-dark)"></i></div><div><div class="c-label">Registration</div><div class="c-val">POSP affiliated with Policy Bazar<br>IP 432083 · Karan Vijay Verma<br>Validity: Lifetime</div></div></div>
       <div class="c-item"><div class="c-icon"><i class="fa-solid fa-clock" style="color:var(--orange)"></i></div><div><div class="c-label">Hours</div><div class="c-val">Sales advice: Mon–Sat, 9 AM – 7 PM IST<br>Claims help: 24/7</div></div></div>
-      <div class="c-item"><div class="c-icon"><i class="fa-solid fa-location-dot"></i></div><div><div class="c-label">Registered Office</div><div class="c-val">Mumbai, Maharashtra, India</div></div></div>
+      <div class="c-item"><div class="c-icon"><i class="fa-solid fa-location-dot"></i></div><div><div class="c-label">Office</div><div class="c-val">Shop No 6, Bhoomi Classic, Mumbai 400104<br><a href="https://www.google.com/maps/search/?api=1&query=Shop+No+6+Bhoomi+Classic+Mumbai+400104" target="_blank" rel="noopener">View on map</a></div></div></div>
     </div>
   </div>
   <div class="contact-form">
@@ -2882,6 +2886,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
       </div>
       <a href="/blog/best-family-health-insurance-india-2026.html" style="font-size:.88rem;font-weight:700;color:var(--teal-dark)">View All Articles →</a>
     </div>
+    <details class="home-more"><summary>Show more guides</summary>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem">
       <a href="/blog/best-family-health-insurance-india-2026.html" style="display:block;padding:18px 20px;background:var(--cream);border:1px solid var(--border);border-radius:14px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 20px rgba(14,165,233,.12)'" onmouseout="this.style.boxShadow='none'"><span style="font-size:.68rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--teal-dark)">Health Insurance</span><p style="font-size:.9rem;font-weight:700;color:var(--dark);margin-top:6px;line-height:1.4">Best Family Health Insurance Plans in India 2026</p></a>
       <a href="/blog/health-insurance-exclusions-india.html" style="display:block;padding:18px 20px;background:var(--cream);border:1px solid var(--border);border-radius:14px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 20px rgba(14,165,233,.12)'" onmouseout="this.style.boxShadow='none'"><span style="font-size:.68rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--teal-dark)">Health Insurance</span><p style="font-size:.9rem;font-weight:700;color:var(--dark);margin-top:6px;line-height:1.4">What Is Not Covered in Health Insurance: 15 Common Exclusions</p></a>
@@ -2895,6 +2900,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
       <a href="/plans/aditya-birla-activ-health.html" style="display:block;padding:18px 20px;background:var(--cream);border:1px solid var(--border);border-radius:14px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 20px rgba(3,105,161,.12)'" onmouseout="this.style.boxShadow='none'"><span style="font-size:.68rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--teal-dark)">Plan Review</span><p style="font-size:.9rem;font-weight:700;color:var(--dark);margin-top:6px;line-height:1.4">Aditya Birla Activ Health Platinum — Features, Premium &amp; Claims</p></a>
       <a href="/plans/manipalcigna-prohealth-prime.html" style="display:block;padding:18px 20px;background:var(--cream);border:1px solid var(--border);border-radius:14px;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 4px 20px rgba(3,105,161,.12)'" onmouseout="this.style.boxShadow='none'"><span style="font-size:.68rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;color:var(--teal-dark)">Plan Review</span><p style="font-size:.9rem;font-weight:700;color:var(--dark);margin-top:6px;line-height:1.4">ManipalCigna ProHealth Prime — Benefits, Premium &amp; Claim Ratio</p></a>
     </div>
+  </details>
   </div>
 </section>
 
