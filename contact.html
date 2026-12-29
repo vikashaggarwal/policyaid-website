@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Policy Aid: Phone, WhatsApp, Grievances</title>
+<meta name="description" content="Contact Policy Aid by phone, WhatsApp or email. Hours, POSP registration details, how we earn and how to raise a grievance.">
+<link rel="canonical" href="https://policyaid.co.in/contact.html">
+<link rel="icon" href="/favicon.ico">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;color:#12202A;background:#F7FBFC;line-height:1.65}
+header,main,footer{max-width:760px;margin:0 auto;padding:20px}
+a{color:#0369A1}h1{margin:.4em 0}h2{margin-top:2em;font-size:1.25rem}
+.box{background:#fff;border:1px solid #DDE8EC;border-radius:12px;padding:16px 20px}
+input,select,textarea{width:100%;box-sizing:border-box;padding:11px;border:1px solid #c5d6dc;border-radius:8px;font:inherit;margin:4px 0 12px}
+.c{display:flex;gap:8px;font-size:.82rem}.c input{width:auto;margin-top:5px}
+button{background:#E11D48;color:#fff;border:0;border-radius:30px;padding:13px 28px;font:inherit;font-weight:700;cursor:pointer}
+footer{font-size:.8rem;color:#5b7282}
+</style>
+</head>
+<body>
+<header><a href="/"><strong>Policy Aid</strong></a> &middot; <a href="/">Back to Home</a></header>
+<main>
+<h1>Contact us</h1>
+<div class="box">
+<p><strong>Phone:</strong> <a href="tel:+919930140305">+91 99301 40305</a><br>
+<strong>WhatsApp:</strong> <a href="https://wa.me/919930140305">+91 99301 40305</a><br>
+<strong>Email:</strong> <a href="mailto:information@policyaid.co.in">information@policyaid.co.in</a></p>
+<p><strong>Sales advice:</strong> Mon&ndash;Sat, 9 AM &ndash; 7 PM IST<br><strong>Claims help:</strong> 24/7</p>
+<p><strong>Location:</strong> Mumbai, India. We help customers across India by phone and WhatsApp.</p>
+</div>
+<h2>Registration</h2>
+<p>Policy Aid operates as an IRDAI-certified POSP affiliated with Policy Bazar.<br>IP code: IP 432083 &middot; Name: Karan Vijay Verma (partner) &middot; Validity: Lifetime</p>
+<h2 id="how-we-earn">How we earn</h2>
+<p>When you buy a policy through us, we earn a commission through Policy Bazar. Quotes and claims help are free to you. As a POSP we sell only products available through Policy Bazar, so our advice does not cover the whole market. Insurer names and logos on this site show companies whose plans we may compare or explain. They do not mean we are appointed by them.</p>
+<h2 id="grievance">Grievances</h2>
+<p>Email <a href="mailto:information@policyaid.co.in?subject=Grievance">information@policyaid.co.in</a> with &ldquo;Grievance&rdquo; in the subject. You can also complain to your insurer's grievance officer. If it is still unresolved, use IRDAI's <a href="https://bimabharosa.irdai.gov.in" rel="noopener">Bima Bharosa portal</a> or call 155255 / 1800 4254 732, or approach the Insurance Ombudsman.</p>
+<h2>Send an enquiry</h2>
+<p>Tell us the product, your city and any existing policy. We reply during sales hours, and the first consultation is free.</p>
+<form id="f">
+<label>Name<input name="name" required></label>
+<label>Mobile<input name="mobile" type="tel" required></label>
+<label>I need help with<select name="enquiry_type" required><option value="">Select</option><option>Buying a new policy</option><option>Renewing my policy</option><option>Filing a claim</option><option>Something else</option></select></label>
+<label>Message<textarea name="message" rows="3"></textarea></label>
+<label class="c"><input type="checkbox" name="consent" value="yes" required><span>I agree that Policy Aid may contact me about this enquiry and may share my details with Policy Bazar and insurers to prepare quotes. See the <a href="/privacy-policy.html">Privacy Policy</a>.</span></label>
+<p><button>Send enquiry</button></p>
+<p id="ok" hidden>Sent. If it is urgent, call or WhatsApp us.</p>
+</form>
+</main>
+<footer>&copy; 2026 Policy Aid &middot; Affiliated with Policy Bazar as POSP &middot; IP Code: IP 432083</footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var p=new URLSearchParams(new FormData(this));p.set('form_type','contact');p.set('timestamp',new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'}));
+  var form=this;
+  fetch('https://script.google.com/macros/s/AKfycbzvEzDo09H1xeRcVvp_fCKVR8aFNaczPyus3GRerySmPszIQw59jhUY2DkYIY3BhwSAGQ/exec?'+p,{method:'GET',mode:'no-cors'})
+    .then(function(){form.reset();document.getElementById('ok').hidden=false;})
+    .catch(function(){alert('Could not send. Please call or WhatsApp us on +91 99301 40305.');});
+});
+</script>
+</body>
+</html>
