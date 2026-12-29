@@ -1419,7 +1419,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
       </ul>
     </li>
     <li><a href="/blog/">Resources</a></li>
-    <li><a href="/about-vikash-aggarwal.html">About</a></li>
+    <li><a href="/about/">About</a></li>
     <li><a href="#" onclick="showSection('contact')" id="nav-contact">Contact</a></li>
   </ul>
 
@@ -1442,7 +1442,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
     <li><a href="/claims-assistance/" onclick="closeMobileNav()"><i class="fa-solid fa-shield-heart" style="color:var(--orange)"></i> Claims Assistance Hub</a></li>
     <li><a href="/insurance-helplines/" onclick="closeMobileNav()"><i class="fa-solid fa-phone" style="color:#0B1F3A"></i> Insurance Helplines</a></li>
     <li><a href="/blog/"><i class="fa-solid fa-book-open"></i> Resources</a></li>
-    <li><a href="/about-vikash-aggarwal.html"><i class="fa-solid fa-user"></i> About</a></li>
+    <li><a href="/about/"><i class="fa-solid fa-user"></i> About</a></li>
     <li><a href="#" onclick="showSection('contact');closeMobileNav()"><i class="fa-solid fa-phone"></i> Contact</a></li>
   </ul>
   <div class="mobile-nav-cta">
@@ -1511,15 +1511,15 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
   </div>
 </section>
 <script>
-/* A/B test of the hero promise. A = original, B = claims help from a named adviser */
+/* A/B test of the hero promise. A = original, B = claims help from Policy Aid */
 (function(){
   var v;try{v=localStorage.getItem('pa_hero');}catch(e){}
   if(v!=='A'&&v!=='B'){v=Math.random()<0.5?'A':'B';try{localStorage.setItem('pa_hero',v);}catch(e){}}
   var q=/[?&]hero=([AB])/.exec(location.search);if(q){v=q[1];try{localStorage.setItem('pa_hero',v);}catch(e){}}
   if(v==='B'){
     var h=document.querySelector('#heroSection h1'),p=document.querySelector('#heroSection .hero-sub');
-    h.innerHTML='Claim problem?<br><span class="underline-orange">Vikash Aggarwal</span><br><span class="accent">will help you</span>';
-    p.innerHTML='Claims help 24/7 from a named adviser with 22+ years in insurance. Buying or renewing? We compare <strong>Health, Motor &amp; Travel</strong> plans too.';
+    h.innerHTML='Claim problem?<br><span class="underline-orange">Policy Aid</span><br><span class="accent">will help you</span>';
+    p.innerHTML='Claims help 24/7 from a team with 22+ years of insurance experience. Buying or renewing? We compare <strong>Health, Motor &amp; Travel</strong> plans too.';
   }
   document.addEventListener('DOMContentLoaded',function(){if(window.paTrack)paTrack('hero_view',{hero_variant:v});});
 })();
@@ -1873,8 +1873,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
     <h2 class="s-title">How Much Does Your<br>Insurance Cost?</h2>
     <p class="s-sub">Get a personalised quote. No spam, no callbacks unless you want one.</p>
     <div style="display:flex;gap:14px;align-items:center;text-align:left;max-width:560px;margin:0 auto 20px">
-      <img src="/vikash.jpg" alt="Vikash Aggarwal, founder of Policy Aid" width="72" height="72" style="border-radius:50%;object-fit:cover;object-position:top;flex-shrink:0">
-      <div style="font-size:.82rem;line-height:1.6"><strong>Vikash Aggarwal</strong>, Founder · 22+ years in insurance · MBA, Aston University<br>POSP affiliated with Policy Bazar · IP 432083 (Karan Vijay Verma, partner)</div>
+      <div style="font-size:.82rem;line-height:1.6"><strong>Policy Aid</strong> · 22+ years of insurance experience<br>POSP affiliated with Policy Bazar · IP 432083 (Karan Vijay Verma, partner)</div>
     </div>
     <p style="font-size:.8rem;line-height:1.6;max-width:560px;margin:0 auto 20px;text-align:center"><strong>What happens next:</strong> we reply by phone or WhatsApp during sales hours (Mon–Sat, 9 AM – 7 PM IST). Keep your city, ages or vehicle number and any existing policy handy. The first consultation is free.</p>
     <div class="q-form" id="quoteForm">
@@ -3030,7 +3029,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
       <h4>Company</h4>
       <ul>
         <li><a onclick="showSection('about')">About Us</a></li>
-        <li><a href="/about-vikash-aggarwal.html">About Vikash Aggarwal</a></li>
+        <li><a href="/about/">About Policy Aid</a></li>
         <li><a href="/blog/">Blog &amp; Resources</a></li>
         <li><a onclick="showSection('contact')">Contact Us</a></li>
         <li><a href="/careers.html">Careers</a></li>
