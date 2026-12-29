@@ -7,8 +7,7 @@
 <link rel="canonical" href="https://policyaid.co.in/contact.html">
 <link rel="icon" href="/favicon.ico">
 <style>
-body{margin:0;font-family:system-ui,-apple-system,sans-serif;color:#12202A;background:#F7FBFC;line-height:1.65}
-header,main,footer{max-width:760px;margin:0 auto;padding:20px}
+
 a{color:#0369A1}h1{margin:.4em 0}h2{margin-top:2em;font-size:1.25rem}
 .box{background:#fff;border:1px solid #DDE8EC;border-radius:12px;padding:16px 20px}
 input,select,textarea{width:100%;box-sizing:border-box;padding:11px;border:1px solid #c5d6dc;border-radius:8px;font:inherit;margin:4px 0 12px}
@@ -17,38 +16,53 @@ button{background:#E11D48;color:#fff;border:0;border-radius:30px;padding:13px 28
 footer{font-size:.8rem;color:#5b7282}
 </style>
 <script defer src="/js/track.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style id="pa-template">
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Hanken Grotesk',sans-serif;background:#F7FBFC;color:#12202A;line-height:1.65}
+h1,h2{font-family:'Playfair Display',serif}
+.pa-nav{position:sticky;top:0;z-index:100;background:#F7FBFC;border-bottom:1px solid #DDE8EC;padding:0 6%;display:flex;align-items:center;justify-content:space-between;height:68px}
+.pa-nav a{text-decoration:none}
+.pa-nav .n{display:block;font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:900;color:#0369A1;line-height:1.2}
+.pa-nav .t{display:block;font-size:.65rem;color:#E11D48;font-weight:600;letter-spacing:.5px}
+.pa-nav .b{font-size:.85rem;color:#0369A1;font-weight:600}
+.pa-hero{background:linear-gradient(135deg,#12202A,#0369A1);padding:48px 6%;color:#fff;text-align:center}
+.pa-hero h1{margin:0;font-size:2.2rem;line-height:1.2}
+main{max-width:780px;margin:0 auto;padding:32px 20px 56px}
+</style>
 </head>
 <body>
-<header><a href="/"><strong>Policy Aid</strong></a> &middot; <a href="/">Back to Home</a></header>
+<div class="pa-nav"><a href="/"><span class="n">Policy Aid</span><span class="t">FIRST AID FOR INSURANCE</span></a><a class="b" href="/">&larr; Back to Home</a></div>
+<div class="pa-sub" style="display:flex;justify-content:center;gap:22px;padding:7px 12px;font-size:13px;font-weight:600;background:#F0F9FF;border-bottom:1px solid #DDE8EC"><a href="/about/" style="color:#0369A1">About</a><a href="/blog/" style="color:#0369A1">Resources</a><a href="/claims-assistance/" style="color:#0369A1">Claims help</a><a href="/contact.html" style="color:#0369A1">Contact</a></div>
+<div class="pa-hero"><h1>Contact us</h1></div>
 <main>
-<h1>Contact us</h1>
 <div class="box">
 <p><strong>Phone:</strong> <a href="tel:+919930140305">+91 99301 40305</a><br>
 <strong>WhatsApp:</strong> <a href="https://wa.me/919930140305">+91 99301 40305</a><br>
 <strong>Email:</strong> <a href="mailto:information@policyaid.co.in">information@policyaid.co.in</a></p>
-<p><strong>Sales advice:</strong> Mon&ndash;Sat, 9 AM &ndash; 7 PM IST<br><strong>Claims help:</strong> 24/7</p>
-<p><strong>Office:</strong> Shop No 6, Bhoomi Classic, Mumbai 400104 &middot; <a href="https://www.google.com/maps/search/?api=1&query=Shop+No+6+Bhoomi+Classic+Mumbai+400104" target="_blank" rel="noopener">View on map</a><br>We help customers across India by phone and WhatsApp.</p>
+<p><strong>Hours:</strong> Open 24/7 for all enquiries, sales and claims</p>
+<p><strong>Office:</strong> Shop No 6, Bhoomi Classic, Malad, Mumbai 400104 &middot; <a href="https://www.google.com/maps/search/?api=1&query=Shop+No+6+Bhoomi+Classic+Malad+Mumbai+400104" target="_blank" rel="noopener">View on map</a><br>We help customers across India by phone and WhatsApp.</p>
 </div>
 <h2>Registration</h2>
-<p>Policy Aid operates as an IRDAI-certified POSP affiliated with Policy Bazar.<br>IP code: IP 432083 &middot; Name: Karan Vijay Verma (partner) &middot; Validity: Lifetime</p>
+<p>Policy Aid operates as an IRDAI-certified POSP affiliated with Policybazaar.<br>IP code: IP 432083 &middot; Name: Karan Vijay Verma (Owner) &middot; Validity: Lifetime</p>
 <h2 id="grievance">Grievances</h2>
 <p>Email <a href="mailto:information@policyaid.co.in?subject=Grievance">information@policyaid.co.in</a> with &ldquo;Grievance&rdquo; in the subject. You can also complain to your insurer's grievance officer. If it is still unresolved, use IRDAI's <a href="https://bimabharosa.irdai.gov.in" rel="noopener">Bima Bharosa portal</a> or call 155255 / 1800 4254 732, or approach the Insurance Ombudsman.</p>
 <h2>Send an enquiry</h2>
-<p>Tell us the product, your city and any existing policy. We reply during sales hours, and the first consultation is free.</p>
+<p>Tell us the product, your city and any existing policy. We reply, and the first consultation is free.</p>
 <form id="f">
 <label>Name<input name="name" required></label>
 <label>Mobile<input name="mobile" type="tel" required></label>
 <label>I need help with<select name="enquiry_type" required><option value="">Select</option><option>Buying a new policy</option><option>Renewing my policy</option><option>Filing a claim</option><option>Something else</option></select></label>
 <label>Message<textarea name="message" rows="3"></textarea></label>
-<label class="c"><input type="checkbox" name="consent" value="yes" required><span>I agree that Policy Aid may contact me about this enquiry and may share my details with Policy Bazar and insurers to prepare quotes. See the <a href="/privacy-policy.html">Privacy Policy</a>.</span></label>
+<label class="c"><input type="checkbox" name="consent" value="yes" required><span>I agree that Policy Aid may contact me about this enquiry and may share my details with Policybazaar and insurers to prepare quotes. See the <a href="/privacy-policy.html">Privacy Policy</a>.</span></label>
 <p><button>Send enquiry</button></p>
 <p id="ok" hidden>Sent. If it is urgent, call or WhatsApp us.</p>
 </form>
 </main>
 <footer class="pa-footer" style="display:block;text-align:center;padding:32px 20px;border-top:1px solid #DDE8EC;background:#12202A;color:#C5D3DC;font-size:13px;line-height:1.9">
 <p style="margin:0 0 10px;color:inherit;font-size:inherit"><a href="/" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Home</a> <a href="/health-insurance/" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Health</a> <a href="/motor-insurance/" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Motor</a> <a href="/travel-insurance/" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Travel</a> <a href="/claims-assistance/" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Claims help</a> <a href="/blog/" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Resources</a> <a href="/about/" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">About</a> <a href="/contact.html" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Contact &amp; grievances</a> <a href="/privacy-policy.html" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Privacy</a> <a href="/terms-of-use.html" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">Terms</a></p>
-<p class="pb-affiliation" style="margin:0 0 6px;color:inherit;font-size:inherit">IRDAI-certified POSP affiliated with Policy Bazar &middot; IP Code: IP 432083 &middot; Name: Karan Vijay Verma &middot; Validity: Lifetime</p>
-<p style="margin:0 0 6px;color:inherit;font-size:inherit">Office: Shop No 6, Bhoomi Classic, Mumbai 400104 &middot; <a href="tel:+919930140305" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">+91 99301 40305</a> <a href="mailto:information@policyaid.co.in" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">information@policyaid.co.in</a></p>
+<p class="pb-affiliation" style="margin:0 0 6px;color:inherit;font-size:inherit">Policy Aid is owned by Karan Vijay Verma, an IRDAI-certified POSP affiliated with Policybazaar (IP 432083), who solicits all insurance sold through Policy Aid. Validity: Lifetime</p>
+<p style="margin:0 0 6px;color:inherit;font-size:inherit">Office: Shop No 6, Bhoomi Classic, Malad, Mumbai 400104 &middot; <a href="tel:+919930140305" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">+91 99301 40305</a> <a href="mailto:information@policyaid.co.in" style="color:inherit;text-decoration:underline;margin:0 7px;white-space:nowrap">information@policyaid.co.in</a></p>
 <p style="margin:0;color:inherit;font-size:inherit">Insurance is the subject matter of solicitation. Please read the policy brochure carefully before concluding the sale.</p>
 <p style="margin:6px 0 0;color:inherit;font-size:inherit">&copy; 2026 Policy Aid</p>
 </footer>
