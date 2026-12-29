@@ -1368,6 +1368,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
 .home-more[open]>summary{display:table;margin-left:auto;margin-right:auto}
 </style>
   <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"960f8c1951639b19f5f1d974cca6f630"})});</script>
+<script defer src="/js/track.js"></script>
 </head>
 <body>
 
@@ -1509,6 +1510,20 @@ footer{background:var(--dark);color:rgba(255,255,255,.55);padding:60px 6% 28px}
     </div>
   </div>
 </section>
+<script>
+/* A/B test of the hero promise. A = original, B = claims help from a named adviser */
+(function(){
+  var v;try{v=localStorage.getItem('pa_hero');}catch(e){}
+  if(v!=='A'&&v!=='B'){v=Math.random()<0.5?'A':'B';try{localStorage.setItem('pa_hero',v);}catch(e){}}
+  var q=/[?&]hero=([AB])/.exec(location.search);if(q){v=q[1];try{localStorage.setItem('pa_hero',v);}catch(e){}}
+  if(v==='B'){
+    var h=document.querySelector('#heroSection h1'),p=document.querySelector('#heroSection .hero-sub');
+    h.innerHTML='Claim problem?<br><span class="underline-orange">Vikash Aggarwal</span><br><span class="accent">will help you</span>';
+    p.innerHTML='Claims help 24/7 from a named adviser with 22+ years in insurance. Buying or renewing? We compare <strong>Health, Motor &amp; Travel</strong> plans too.';
+  }
+  document.addEventListener('DOMContentLoaded',function(){if(window.paTrack)paTrack('hero_view',{hero_variant:v});});
+})();
+</script>
 
 <!-- INSURER LOGOS STRIP -->
 <div class="insurer-strip">
